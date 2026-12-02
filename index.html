@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Desk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="site-header">
+   <header class="header">
+      <div class="logo">
+        <img src="images/WhatsApp Image 2026-11-15 at 21.36.29.jpeg" alt="">
+      </div>
+
+      <nav class="navbar">
+        <a href="index.html">Dashboard</a>
+        <a href="index.html">Book a Lab</a>
+        <a href="index.html">Availability</a>
+
+         </nav>
+           
+         
+          <div class="profile"> 
+             <button class="btn">BO</button> 
+             <p>Brian Okello</p>
+         </div> 
+     
+   </header>
+   </div>
+
+   <main>
+    <section class="hero-section">
+        <div class="hero-text">
+            <h1>Good Morning, Brian</h1>
+            <br>
+
+            <p>Reserve a seat in a computer lab for your practicals,
+                <br> 
+                group work or revision in less than a minute.
+            </p>
+            <br>
+
+            <button class="btn2">Book a Lab</button>
+        </div>
+        <div class="hero-image">
+            <img src="images/WhatsApp Image 2026-11-15 at 21.36.29 2.jpeg" alt="">
+        </div>
+
+    </section>
+
+        <section class="labs-open">
+           <div class="cards">
+               <div class="card">
+                <div class="card-image">🖥️</div>
+                   
+                <div class="card-text">
+                    <h2>4</h2>
+                    <p>labs open</p>
+                </div>
+                </div>
+
+                <div class="card">
+                <div class="card-image">📅</div>
+                   
+                <div class="card-text">
+                    <h2>2</h2>
+                    <p>Your upcoming bookings</p>
+                </div>
+                </div>
+
+                <div class="card">
+                <div class="card-image"> 🕓</div>
+                   
+                <div class="card-text">
+                    <h2>6 hrs</h2>
+                    <p>Booked this week</p>
+                </div>
+               </div>
+
+           </div>
+        </section>
+
+        <section class="Book-lab">
+            <div class="cards2">
+                <div class="card2">
+                    <h3>Book a Lab</h3>
+                    <br>
+
+                    <p>Bookings are for two-hour slots between 8:00 AM and 6:00 PM.
+                    </p>
+                    <br>
+                    <form>
+                        <input type="text" name="name" placeholder="Full Name">
+                        <br>
+
+                        <input type="text" name="Registration number" placeholder="Registration Number">
+
+                        <input type="date" name="date" placeholder="mm/dd/yyy">
+
+                        <label for="lab"></label>
+                        <select name="lab" id="lab">
+                            <option value="Choose lab">Choose lab</option>
+                        </select>
+
+                           <label for="time">
+                                    
+                            </label>
+                            <select name="time" id="time">
+                                <option value="Choose a time slot">Choose a time slot</option>
+                            </select>
+
+                            <input type="text" name="purpose" placeholder=" Purpose of booking (e.g. group project, practical revision)">
+                            
+                        <button class="btn3">Confirm Booking</button>
+                    </form>
+                </div>
+
+
+                 <div class="card2">
+                    <h3>Today's availability</h3>
+                    <br>
+
+                    <p>Seats left for the next time slot.
+                    </p>
+                    <br>
+                    <table class="table">
+                        <tr>
+                            <th>LAB</th>
+                            <th>SEATS LEFT</th>
+                            <th>STATUS</th>
+                        </tr>
+
+                        <tr>
+                            <td>ADB LAB 1</td>
+                            <td>24</td>
+                            <td><button class="btn4">Available</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>ADB LAB 2</td>
+                            <td>5</td>
+                            <td><button class="btn5">Few Seats</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>ADB LAB 3</td>
+                            <td>0</td>
+                            <td><button class="btn6">Full</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>ADB LAB 4</td>
+                            <td>31</td>
+                            <td><button class="btn7">Available</button></td>
+                        </tr>
+
+                        
+
+                    </table>
+
+                    <p>Labs used for examinations are closed to bookings on exam days.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+   </main>
+
+   <footer class="footer">
+         <p>&copy;2026 LabDesk Lab Booking System | BBCII - ICWD Exams  </p>
+   </footer>
+
+    
+</body>
+</html>
